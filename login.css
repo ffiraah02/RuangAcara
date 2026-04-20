@@ -1,0 +1,157 @@
+/* Login Page Specific Styles */
+.login-page {
+  background: 
+    radial-gradient(circle at 50% 0%, rgba(43, 98, 255, 0.4) 0%, transparent 70%),
+    linear-gradient(rgba(2, 6, 23, 0.9), rgba(2, 6, 23, 0.9)),
+    url('images/bg 2.jpg');
+  background-size: 100% 100%, 100% 100%, cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.login-shell {
+  width: 100%;
+  max-width: 1200px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  position: relative;
+}
+
+.login-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.back-nav .back-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+}
+
+.back-nav .back-link:hover {
+  color: #ffffff;
+}
+
+.login-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.login-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.login-step {
+  display: none;
+  width: 100%;
+  max-width: 400px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.login-step[data-active="true"] {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.login-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+.login-options, .login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.btn-login-option, .btn-social, .btn-done, .login-input {
+  width: 100%;
+  padding: 14px 24px;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.btn-login-option:hover, .btn-social:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #ffffff;
+}
+
+.login-divider {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin: 10px 0;
+}
+
+.btn-social.google {
+  background: rgba(255, 255, 255, 0.9);
+  color: #020617;
+  border: none;
+}
+
+.btn-social.facebook {
+  background: #1877f2;
+  color: #ffffff;
+  border: none;
+}
+
+.login-input {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  text-align: left;
+  outline: none;
+}
+
+.login-input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.login-input:focus {
+  border-color: var(--accent-blue);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.btn-done {
+  background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+  border: none;
+  margin-top: 10px;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-done.active {
+  opacity: 1;
+  cursor: pointer;
+}

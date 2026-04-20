@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruang Acara | Log In</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body class="login-page">
+  <div class="login-shell">
+    <header class="login-header">
+      <div class="back-nav">
+        <a href="index.html" class="back-link">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+          <span>Back</span>
+        </a>
+      </div>
+      <div class="login-logo">
+        <div class="brand-logo">
+          <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 15L20 5L35 15V35H25V25H15V35H5V15Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="brand-name">
+          <strong>Ruang</strong><br>Acara
+        </div>
+      </div>
+      <div class="header-spacer"></div>
+    </header>
+
+    <main class="login-content">
+      <!-- Step 1: Initial Selection -->
+      <div class="login-step" id="step-1" data-active="true">
+        <h1 class="login-title">Log In</h1>
+        <div class="login-options">
+          <button class="btn-login-option" id="btn-recruiter">as Recruiter</button>
+          <div class="login-divider">or</div>
+          <button class="btn-login-option" id="btn-seeker">as JOB Seeker</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Social Login (Recruiter) -->
+      <div class="login-step" id="step-2" data-active="false">
+        <h1 class="login-title">Log In as Recruiter</h1>
+        <div class="login-options">
+          <button class="btn-social google" id="btn-google">Log In with Google</button>
+          <button class="btn-social facebook" id="btn-facebook">Log In with Facebook</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Email Input -->
+      <div class="login-step" id="step-3" data-active="false">
+        <h1 class="login-title">Log In as Recruiter</h1>
+        <div class="login-form">
+          <input type="email" class="login-input" placeholder="Enter your Email Account" id="email-input">
+          <button class="btn-done" id="btn-done" disabled>Done</button>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="login.js"></script>
+</body>
+</html>
